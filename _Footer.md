@@ -1,0 +1,1 @@
+Liniennetz-Editor · [[Quellcode und Issues auf GitHub](https://github.com/transitmapper/liniennetzeditor)](https://github.com/transitmapper/liniennetzeditor) · Sicherheitslücken bitte nur wie in der `SECURITY.md` beschrieben melden.
