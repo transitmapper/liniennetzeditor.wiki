@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Erste Schritte</h1>
+<!--StartFragment--><html><head></head><body>
 <p>Diese Seite führt dich vom leeren Projekt zur ersten fertigen Linie.</p>
 <h2>1. Startbildschirm</h2>
 <p>Beim Aufruf erscheint der Startbildschirm mit einer kleinen Animation und diesen Optionen:</p>
