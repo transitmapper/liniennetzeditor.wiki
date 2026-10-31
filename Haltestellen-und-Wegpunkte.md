@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Haltestellen und Wegpunkte</h1>
+<!--StartFragment--><html><head></head><body>
 <h2>Haltestellen anlegen und platzieren</h2>
 <p>Im Reiter <strong>Netz</strong> öffnet <strong>Haltestellen…</strong> das gleichnamige Fenster. Es schwebt am rechten Rand, du kannst also gleichzeitig im Plan klicken.</p>
 <ol>
