@@ -22,3 +22,6 @@
 - [[Tastenkombinationen]]
 - [[FAQ]]
 - [[Konzept und Roadmap|Konzept-und-Roadmap]]
+
+**Über das Projekt**
+- [[Hinweis zur KI-Nutzung|Hinweis-zur-KI-Nutzung]]
